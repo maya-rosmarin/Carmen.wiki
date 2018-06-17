@@ -1,5 +1,11 @@
-### 1. Display 3 default cities with pre-fetched itinerary (New York / Tokyo / ) on main page
-### 2. Allow user input travel specification
+### 1. Displays 3 default cities with pre-fetched itinerary on main page
+* New York
+* Tokyo
+### 2. Allows user input travel specification
 * place
 * time
-### 3. Tags reflect users' travel specification
+* budget
+* cuisine
+* activity
+### 3. Reflects users' travel specification with tags
+### 4. All input field on-focus shows dropdown menu
