@@ -9,3 +9,4 @@
 * activity
 ### 3. Reflects users' travel specification with tags
 ### 4. All input field on-focus shows dropdown menu
+### 5. Generates eats, hotels, activities and transportation 
