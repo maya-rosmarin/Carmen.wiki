@@ -10,11 +10,13 @@
 ## LandingPage
 
 ### LandingQueryLocation
-![](https://github.com/maya-rosmarin/Remembr/blob/master/app/assets/images/Wireframes/Landing_1_Location_Query.png)
+![](https://github.com/maya-rosmarin/TravelAgent/blob/master/assets/wireframes/Landing_1_Location_Query.png)
 
 ### LandingQueryDuration
-![](https://github.com/maya-rosmarin/Remembr/blob/master/app/assets/images/Wireframes/Landing_2_Duration_Query.png)
+![](https://github.com/maya-rosmarin/TravelAgent/blob/master/assets/wireframes/Landing_2_Duration_Query.png)
 
+### LandingQueryBudget
+![](https://github.com/maya-rosmarin/TravelAgent/blob/master/assets/wireframes/Landing_3_Budget_Query%20.png)
 
 **Note:** All other components are rendered inside `MainPage`
 ## TagBar
