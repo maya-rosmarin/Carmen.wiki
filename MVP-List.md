@@ -17,6 +17,6 @@
 ### 4. All input field on-focus shows dropdown options
 ### 5. Generates random daily itinerary
 ### 6. (bonus) New account creation, login, and guest/demo login
-Users can sign up, sign in, log out
-Users can use a demo login to experience the site
-Users have to sign in in order to access any feature
+* Users can sign up, sign in, log out
+* Users can use a demo login to experience the site
+* Users can save itineraries
